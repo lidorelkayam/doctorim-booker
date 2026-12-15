@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.browser-profile/
+.telegram-pairing.json*
+*.sqlite*
+*.db
+*.db-*
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/

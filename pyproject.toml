@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "doctorim-booker"
+version = "0.1.0"
+description = "Monitor Doctorim appointment availability"
+requires-python = ">=3.11"
+dependencies = [
+    "aiosqlite>=0.20,<1",
+    "httpx>=0.27,<1",
+    "langchain-openai>=1.8,<2",
+    "langgraph>=1,<2",
+    "langgraph-checkpoint-sqlite>=3,<4",
+    "mcp>=1.26,<2",
+    "playwright>=1.51,<2",
+    "python-dotenv>=1,<2",
+]
+
+[project.scripts]
+doctorim-booker = "doctorim_booker.main:main"
+doctorim-browser-mcp = "doctorim_booker.mcp_servers.browser:main"
+doctorim-telegram-mcp = "doctorim_booker.telegram:notification_main"
